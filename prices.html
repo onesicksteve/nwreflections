@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prices | North Wales Reflections</title>
+<meta name="description" content="Counselling session prices at North Wales Reflections. Sessions from £20.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.prices-section { background: white; padding: 80px; }
+.prices-intro { max-width: 660px; margin-bottom: 56px; }
+.prices-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.price-card {
+  border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+  transition: box-shadow 0.25s;
+}
+.price-card:hover { box-shadow: 0 12px 40px rgba(0,0,0,0.09); }
+.price-card-head {
+  background: linear-gradient(135deg, #c5d9c7, #d8e8da);
+  padding: 24px; display: flex; align-items: center; gap: 16px;
+}
+.price-card-initial {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: white; display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 500; color: var(--green-dark);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.12); flex-shrink: 0;
+}
+.price-card-headinfo h3 { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 500; color: var(--charcoal); margin-bottom: 2px; }
+.price-card-headinfo .role { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--green-dark); font-weight: 700; }
+.price-card-body { padding: 24px; }
+.price-row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.price-row:last-child { border-bottom: none; }
+.price-row-label { font-size: 0.85rem; color: var(--ink); font-weight: 400; }
+.price-row-amount { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 500; color: var(--green-dark); }
+.price-card.featured { border-color: var(--green-muted); }
+.price-card.featured .price-card-head { background: linear-gradient(135deg, var(--green-dark), var(--green)); }
+.price-card.featured .price-card-initial { color: var(--green-dark); }
+.price-card.featured .price-card-headinfo h3 { color: white; }
+.price-card.featured .price-card-headinfo .role { color: var(--green-pale); }
+.low-cost-highlight {
+  margin-top: 32px; background: var(--terra-pale); border: 1px solid #e5c5b0;
+  border-radius: 12px; padding: 32px; display: flex; gap: 24px; align-items: flex-start;
+}
+.low-cost-icon { font-size: 2rem; flex-shrink: 0; }
+.low-cost-text h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 500; color: var(--charcoal); margin-bottom: 8px; }
+.low-cost-text p { font-size: 0.88rem; color: var(--mid); line-height: 1.7; font-weight: 300; }
+.low-cost-text .price-big { font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--terra); font-weight: 500; margin: 8px 0; }
+.payment-section { background: var(--cream-dark); padding: 80px; }
+.payment-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 48px; }
+.pay-item { background: white; border-radius: 10px; padding: 28px; border: 1px solid var(--border); text-align: center; }
+.pay-icon { font-size: 1.8rem; margin-bottom: 12px; }
+.pay-item h4 { font-family: 'Playfair Display', serif; font-size: 1.05rem; font-weight: 500; color: var(--charcoal); margin-bottom: 8px; }
+.pay-item p { font-size: 0.82rem; color: var(--mid); line-height: 1.65; font-weight: 300; }
+@media(max-width:900px){
+  .prices-section,.payment-section{padding:60px 24px;}
+  .prices-grid,.payment-grid{grid-template-columns:1fr;}
+  .low-cost-highlight{flex-direction:column;gap:16px;}
+}
+</style>
+</head>
+<body>
+<div class="page-header">
+  <div class="tag">Transparent pricing</div>
+  <h1>Session prices</h1>
+  <p>We believe in being upfront about costs. Below you'll find the full pricing for every counsellor and service we offer.</p>
+</div>
+
+<section class="prices-section">
+  <div class="prices-intro reveal">
+    <div class="tag">Per counsellor</div>
+    <p class="section-intro">Prices vary slightly depending on the counsellor and service type. All sessions are 50 minutes unless otherwise agreed.</p>
+  </div>
+
+  <div class="prices-grid">
+    <div class="price-card reveal reveal-d1">
+      <div class="price-card-head"><div class="price-card-initial">S</div><div class="price-card-headinfo"><h3>Sally Jones</h3><div class="role">MBACP · Senior Counsellor</div></div></div>
+      <div class="price-card-body">
+        <div class="price-row"><span class="price-row-label">Individual Counselling</span><span class="price-row-amount">£50</span></div>
+        <div class="price-row"><span class="price-row-label">Couples Counselling</span><span class="price-row-amount">£60</span></div>
+      </div>
+    </div>
+
+    <div class="price-card reveal reveal-d2">
+      <div class="price-card-head"><div class="price-card-initial">L</div><div class="price-card-headinfo"><h3>Lisa Batham</h3><div class="role">MBACP · Senior Counsellor</div></div></div>
+      <div class="price-card-body">
+        <div class="price-row"><span class="price-row-label">Individual Counselling</span><span class="price-row-amount">£50</span></div>
+        <div class="price-row"><span class="price-row-label">Couples Counselling</span><span class="price-row-amount">£60</span></div>
+      </div>
+    </div>
+
+    <div class="price-card reveal reveal-d3">
+      <div class="price-card-head"><div class="price-card-initial">C</div><div class="price-card-headinfo"><h3>Charlotte Cropper</h3><div class="role">MBACP · Counsellor</div></div></div>
+      <div class="price-card-body">
+        <div class="price-row"><span class="price-row-label">Individual Counselling</span><span class="price-row-amount">£45</span></div>
+        <div class="price-row"><span class="price-row-label">Young People (11–18)</span><span class="price-row-amount">£40</span></div>
+      </div>
+    </div>
+
+    <div class="price-card reveal reveal-d4">
+      <div class="price-card-head"><div class="price-card-initial">T</div><div class="price-card-headinfo"><h3>Tina Emery</h3><div class="role">MBACP · Counsellor</div></div></div>
+      <div class="price-card-body">
+        <div class="price-row"><span class="price-row-label">Individual Counselling</span><span class="price-row-amount">£45</span></div>
+        <div class="price-row"><span class="price-row-label">Telephone Counselling</span><span class="price-row-amount">£45</span></div>
+        <div class="price-row"><span class="price-row-label">Counselling for Students</span><span class="price-row-amount">£40</span></div>
+      </div>
+    </div>
+
+    <div class="price-card reveal reveal-d5">
+      <div class="price-card-head"><div class="price-card-initial">J</div><div class="price-card-headinfo"><h3>Jonathan Taylor</h3><div class="role">BACP · Counsellor</div></div></div>
+      <div class="price-card-body">
+        <div class="price-row"><span class="price-row-label">Individual Counselling</span><span class="price-row-amount">£45</span></div>
+      </div>
+    </div>
+
+    <div class="price-card reveal reveal-d6">
+      <div class="price-card-head" style="background:linear-gradient(135deg,#f5ede6,#ecddd5)"><div class="price-card-initial">E</div><div class="price-card-headinfo"><h3>Workplace Wellbeing</h3><div class="role">Corporate Service</div></div></div>
+      <div class="price-card-body">
+        <div class="price-row"><span class="price-row-label">In-Work Counselling</span><span class="price-row-amount" style="font-size:0.9rem;color:var(--mid)">POA</span></div>
+        <p style="font-size:0.78rem;color:var(--muted);margin-top:10px;font-weight:300">Terms discussed directly with Sally. Contact us for a quote.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="low-cost-highlight reveal">
+    <div class="low-cost-icon">🎓</div>
+    <div class="low-cost-text">
+      <h3>Can't afford the standard rate?</h3>
+      <div class="price-big">£20 per session</div>
+      <p>Our placement counsellor Erin Kenway offers low-cost sessions at just £20 each. These sessions are fully supervised by a senior counsellor and delivered to exactly the same ethical and professional standards. To book, contact Sally on <a href="mailto:sally@nwreflections.co.uk" style="color:var(--terra);font-weight:700">sally@nwreflections.co.uk</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="payment-section">
+  <div class="reveal" style="text-align:center">
+    <div class="tag" style="justify-content:center">Practical info</div>
+    <h2 class="section-title" style="margin-top:10px">Payment & cancellations</h2>
+  </div>
+  <div class="payment-grid">
+    <div class="pay-item reveal reveal-d1"><div class="pay-icon">💳</div><h4>Payment</h4><p>[PLACEHOLDER — Sally to add payment method details here. e.g. bank transfer, card, cash etc.]</p></div>
+    <div class="pay-item reveal reveal-d2"><div class="pay-icon">📅</div><h4>Cancellations</h4><p>[PLACEHOLDER — Sally to add her cancellation policy here. e.g. 24/48 hours notice required.]</p></div>
+    <div class="pay-item reveal reveal-d3"><div class="pay-icon">❓</div><h4>Still have questions?</h4><p>Get in touch and we'll be happy to talk through costs and what to expect before you commit to anything.</p></div>
+  </div>
+</section>
+
+<div class="pullquote">
+  <blockquote>"You don't have to see the whole staircase. Just take the first step."</blockquote>
+  <cite>Martin Luther King Jr.</cite>
+</div>
+
+<script src="shared.js"></script>
+</body>
+</html>

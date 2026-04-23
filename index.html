@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>North Wales Reflections | Counselling in Colwyn Bay</title>
+<meta name="description" content="Professional counselling in Colwyn Bay and across North Wales. Individual, couples, and young people's counselling — in person, online, or by phone. Sessions from £20.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+/* ── HERO ── */
+.hero {
+  min-height: 100vh; padding-top: 70px;
+  display: grid; grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+.hero-left {
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 80px 60px 80px 80px; position: relative; z-index: 2;
+}
+.hero-badges {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 32px;
+  opacity: 0; animation: fadeUp 0.6s 0.1s ease forwards;
+}
+.badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--green-pale); border: 1px solid var(--green-muted);
+  color: var(--green-dark); font-size: 0.7rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.1em; padding: 5px 12px; border-radius: 3px;
+}
+.badge-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--green); }
+.badge-sep { width: 1px; height: 14px; background: var(--border); }
+.badge-plain { font-size: 0.7rem; color: var(--muted); font-weight: 400; }
+.hero-h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 4.5vw, 5rem);
+  font-weight: 500; line-height: 1.1; color: var(--charcoal);
+  opacity: 0; animation: fadeUp 0.6s 0.22s ease forwards;
+}
+.hero-h1 em { font-style: italic; color: var(--green-dark); }
+.hero-sub {
+  font-size: 1.05rem; color: var(--mid); line-height: 1.8;
+  font-weight: 300; max-width: 440px; margin: 22px 0 38px;
+  opacity: 0; animation: fadeUp 0.6s 0.34s ease forwards;
+}
+.hero-actions {
+  display: flex; gap: 20px; align-items: center; flex-wrap: wrap;
+  opacity: 0; animation: fadeUp 0.6s 0.46s ease forwards;
+}
+.hero-stats {
+  display: flex; gap: 0; margin-top: 56px; padding-top: 40px;
+  border-top: 1px solid var(--border);
+  opacity: 0; animation: fadeUp 0.6s 0.58s ease forwards;
+}
+.stat { padding-right: 32px; margin-right: 32px; border-right: 1px solid var(--border); }
+.stat:last-child { border: none; padding: 0; margin: 0; }
+.stat-n {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem; font-weight: 500; line-height: 1;
+  color: var(--green-dark); margin-bottom: 3px;
+}
+.stat-l { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.09em; }
+
+.hero-right { position: relative; overflow: hidden; }
+.hero-right-bg {
+  position: absolute; inset: 0;
+  background: linear-gradient(150deg, #c5d9c7 0%, #d5e3d0 25%, #e4d5c4 65%, #cfc4b5 100%);
+}
+.hero-wave { position: absolute; left: -2px; top: 0; bottom: 0; width: 80px; z-index: 2; }
+.hero-right-content {
+  position: absolute; inset: 0; z-index: 3;
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: flex-end;
+  padding: 60px 48px 60px 80px; gap: 16px;
+  opacity: 0; animation: fadeIn 1s 0.4s forwards;
+}
+.fcard {
+  background: white; border-radius: 12px;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.1);
+  padding: 18px 22px; width: 240px;
+}
+.fcard.wide { width: 280px; }
+.fcard-icon { font-size: 1.3rem; margin-bottom: 8px; }
+.fcard-title { font-size: 0.82rem; font-weight: 700; color: var(--charcoal); margin-bottom: 4px; }
+.fcard-body { font-size: 0.74rem; color: var(--mid); line-height: 1.5; font-weight: 300; }
+.fcard-stars { color: #d4a030; font-size: 0.72rem; letter-spacing: 2px; margin-bottom: 6px; }
+.fcard-quote { font-size: 0.76rem; color: var(--mid); font-style: italic; line-height: 1.55; margin-bottom: 8px; font-weight: 300; }
+.fcard-attr { font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+.fcard-green { border-left: 3px solid var(--green); }
+.fcard-tag {
+  display: inline-block; background: var(--green-pale); color: var(--green-dark);
+  font-size: 0.66rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.09em; padding: 3px 9px; border-radius: 2px; margin-bottom: 8px;
+}
+
+/* ── WHO ── */
+.who { background: var(--cream-dark); padding: 100px 80px; }
+.who-inner { display: grid; grid-template-columns: 1fr 1.1fr; gap: 80px; align-items: center; }
+.who-cards { display: flex; flex-direction: column; gap: 14px; }
+.who-card {
+  background: white; border-radius: 10px; padding: 20px 24px;
+  border: 1px solid var(--border); border-left: 3px solid var(--green-muted);
+  display: flex; gap: 16px; align-items: flex-start;
+  transition: border-left-color 0.2s, box-shadow 0.2s;
+}
+.who-card:hover { border-left-color: var(--green); box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+.who-card-icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 2px; }
+.who-card-text strong { display: block; font-size: 0.88rem; font-weight: 700; color: var(--charcoal); margin-bottom: 3px; }
+.who-card-text p { font-size: 0.81rem; color: var(--mid); line-height: 1.55; font-weight: 300; }
+
+/* ── PROCESS ── */
+.process { background: white; padding: 100px 80px; }
+.process-header { text-align: center; margin-bottom: 72px; }
+.process-header .tag { justify-content: center; }
+.process-header .tag::before { display: none; }
+.process-header .tag::after { content: ''; display: block; width: 24px; height: 1.5px; background: var(--green); }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.step-item { background: white; padding: 44px 36px; }
+.step-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem; font-weight: 400; color: var(--green-pale);
+  line-height: 1; margin-bottom: 20px; user-select: none;
+  transition: color 0.3s;
+}
+.step-item:hover .step-number { color: var(--green-muted); }
+.step-item h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 500; color: var(--charcoal); margin-bottom: 12px; }
+.step-item p { font-size: 0.85rem; color: var(--mid); line-height: 1.75; font-weight: 300; }
+.process-note {
+  margin-top: 40px; padding: 24px 32px;
+  background: var(--green-pale); border-radius: 8px;
+  border: 1px solid var(--green-muted);
+  display: flex; align-items: center; gap: 18px;
+}
+.process-note-icon { font-size: 1.4rem; flex-shrink: 0; }
+.process-note p { font-size: 0.87rem; color: var(--green-deep); line-height: 1.65; }
+.process-note strong { font-weight: 700; }
+
+/* ── SERVICES PREVIEW ── */
+.services-preview { background: var(--cream-dark); padding: 100px 80px; }
+.sp-top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 52px; gap: 40px; }
+.sp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.scard {
+  background: white; border-radius: 10px; padding: 32px 28px;
+  border: 1px solid var(--border); display: flex; flex-direction: column;
+  position: relative; overflow: hidden;
+  transition: transform 0.22s, box-shadow 0.22s;
+}
+.scard::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--green-muted); transition: background 0.2s;
+}
+.scard:hover { transform: translateY(-4px); box-shadow: 0 16px 44px rgba(0,0,0,0.08); }
+.scard:hover::before { background: var(--green); }
+.scard-icon { font-size: 1.5rem; margin-bottom: 16px; }
+.scard h3 { font-family: 'Playfair Display', serif; font-size: 1.12rem; font-weight: 500; color: var(--charcoal); margin-bottom: 10px; }
+.scard p { font-size: 0.83rem; color: var(--mid); line-height: 1.75; font-weight: 300; flex: 1; }
+.scard-price { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.8rem; font-weight: 700; color: var(--green-dark); }
+.low-cost {
+  margin-top: 16px; background: var(--terra-pale); border: 1px solid #e5c5b0;
+  border-radius: 8px; padding: 14px 22px; text-align: center; font-size: 0.84rem; color: var(--ink);
+}
+.low-cost strong { color: var(--terra); }
+
+/* ── TEAM PREVIEW ── */
+.team-preview { background: white; padding: 100px 80px; }
+.tp-top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 52px; gap: 40px; }
+.tp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.tcard { border-radius: 10px; overflow: hidden; border: 1px solid var(--border); transition: transform 0.22s, box-shadow 0.22s; background: white; }
+.tcard:hover { transform: translateY(-4px); box-shadow: 0 16px 44px rgba(0,0,0,0.08); }
+.tcard-photo { height: 200px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.tcard-photo-bg { position: absolute; inset: 0; background: linear-gradient(135deg, #c5d9c7 0%, #d8e8da 100%); }
+.tcard-initial {
+  width: 80px; height: 80px; border-radius: 50%;
+  background: white; display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif; font-size: 2.1rem; font-weight: 500; color: var(--green-dark);
+  position: relative; z-index: 1; box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+.tcard-body { padding: 22px 24px 26px; }
+.tcard-name { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 500; color: var(--charcoal); margin-bottom: 3px; }
+.tcard-role { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em; color: var(--green-dark); margin-bottom: 10px; }
+.tcard-bio { font-size: 0.81rem; color: var(--mid); line-height: 1.7; font-weight: 300; }
+
+/* ── TESTIMONIALS ── */
+.testimonials { background: var(--cream-dark); padding: 100px 80px; }
+.testi-header { text-align: center; margin-bottom: 56px; }
+.testi-header .tag { justify-content: center; }
+.testi-header .tag::before { display: none; }
+.testi-header .tag::after { content: ''; display: block; width: 24px; height: 1.5px; background: var(--green); }
+.testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.testi-card { background: white; border: 1px solid var(--border); border-radius: 10px; padding: 30px 28px; }
+.testi-stars { color: #d4a030; font-size: 0.78rem; letter-spacing: 2px; margin-bottom: 14px; }
+.testi-open { font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--green-muted); line-height: 0.8; margin-bottom: 10px; display: block; }
+.testi-text { font-size: 0.87rem; color: var(--mid); line-height: 1.8; font-style: italic; font-weight: 300; margin-bottom: 20px; }
+.testi-attr { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 700; }
+
+/* ── CONCERNS ── */
+.concerns { background: white; padding: 100px 80px; }
+.concerns-inner { display: grid; grid-template-columns: 380px 1fr; gap: 80px; align-items: start; }
+.concerns-left { position: sticky; top: 90px; }
+.tag-cloud { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.c-tag {
+  background: var(--cream-dark); border: 1px solid var(--border);
+  padding: 8px 18px; border-radius: 3px;
+  font-size: 0.83rem; font-weight: 400; color: var(--ink);
+  text-decoration: none; transition: background 0.18s, border-color 0.18s, color 0.18s;
+}
+.c-tag:hover { background: var(--green); border-color: var(--green); color: white; }
+
+/* responsive */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-left { padding: 60px 24px; }
+  .hero-right { height: 320px; }
+  .hero-stats { flex-wrap: wrap; gap: 24px; }
+  .stat { border: none; padding: 0; margin: 0; }
+  .who, .process, .services-preview, .team-preview, .testimonials, .concerns { padding: 64px 24px; }
+  .who-inner { grid-template-columns: 1fr; gap: 40px; }
+  .steps { grid-template-columns: 1fr; }
+  .sp-top, .tp-top { flex-direction: column; gap: 16px; }
+  .sp-grid, .tp-grid, .testi-grid { grid-template-columns: 1fr; }
+  .concerns-inner { grid-template-columns: 1fr; gap: 40px; }
+  .concerns-left { position: static; }
+}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-badges">
+      <span class="badge"><span class="badge-dot"></span>BACP Accredited</span>
+      <span class="badge-sep"></span>
+      <span class="badge-plain">Colwyn Bay · Est. 2015</span>
+    </div>
+    <h1 class="hero-h1">A safe space<br>to <em>talk</em> and<br>begin to heal.</h1>
+    <p class="hero-sub">Professional counselling for individuals, couples, and young people across North Wales — in person, by phone, or online. Sessions from £20.</p>
+    <div class="hero-actions">
+      <a href="https://clientportal.uk.zandahealth.com/clientportal/northwalesreflections" class="btn-primary" target="_blank">Book an appointment</a>
+      <a href="services.html" class="btn-outline">See our services</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-n">10+</div><div class="stat-l">Years in practice</div></div>
+      <div class="stat"><div class="stat-n">6</div><div class="stat-l">Qualified counsellors</div></div>
+      <div class="stat"><div class="stat-n">£20</div><div class="stat-l">Sessions from</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-right-bg"></div>
+    <svg class="hero-wave" viewBox="0 0 80 900" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M80,0 C60,150 20,250 40,450 C60,650 80,750 60,900 L0,900 L0,0 Z" fill="#faf8f5"/>
+    </svg>
+    <div class="hero-right-content">
+      <div class="fcard wide fcard-green">
+        <div class="fcard-tag">Prestige Award 2023/24</div>
+        <div class="fcard-title">★ Award-winning practice</div>
+        <div class="fcard-body">Recognised for excellence in counselling services in North Wales.</div>
+      </div>
+      <div class="fcard">
+        <div class="fcard-icon">🌿</div>
+        <div class="fcard-title">Integrative approach</div>
+        <div class="fcard-body">Sessions tailored to you — we blend approaches to find what works best.</div>
+      </div>
+      <div class="fcard wide">
+        <div class="fcard-stars">★★★★★</div>
+        <div class="fcard-quote">"Sally really made us feel at ease, comfortable and relaxed. Excellent session — looking forward to further appointments."</div>
+        <div class="fcard-attr">— Couples client</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band reveal">
+  <p><strong>Ready to take the first step?</strong> Available Mon–Fri 9am–8pm and Saturday 9am–3pm. No referral needed.</p>
+  <a href="https://clientportal.uk.zandahealth.com/clientportal/northwalesreflections" class="band-cta" target="_blank">Book Online</a>
+</div>
+
+<section class="who">
+  <div class="who-inner">
+    <div class="reveal">
+      <div class="tag">You're not alone</div>
+      <h2 class="section-title">You don't have to be in crisis to reach out</h2>
+      <p class="section-intro">People come to us for all sorts of reasons. If something is weighing on you — big or small — counselling can help you find a way through it.</p>
+      <br><a href="contact.html" class="btn-outline" style="margin-top:8px">Get in touch today</a>
+    </div>
+    <div class="who-cards">
+      <div class="who-card reveal reveal-d1">
+        <div class="who-card-icon">😔</div>
+        <div class="who-card-text"><strong>Feeling low or overwhelmed</strong><p>When anxiety, depression, or stress starts to affect your daily life and you're not sure who to talk to.</p></div>
+      </div>
+      <div class="who-card reveal reveal-d2">
+        <div class="who-card-icon">💔</div>
+        <div class="who-card-text"><strong>Going through a difficult time</strong><p>Bereavement, relationship breakdown, separation, trauma — life can be hard. You don't have to face it alone.</p></div>
+      </div>
+      <div class="who-card reveal reveal-d3">
+        <div class="who-card-icon">🔄</div>
+        <div class="who-card-text"><strong>Stuck in the same patterns</strong><p>If you keep finding yourself in the same situations or struggling with the same feelings, therapy can help you understand why.</p></div>
+      </div>
+      <div class="who-card reveal reveal-d4">
+        <div class="who-card-icon">🌱</div>
+        <div class="who-card-text"><strong>Ready to make a change</strong><p>You don't need a specific problem to start. Many people simply want to grow, gain perspective, and feel more like themselves.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="process-header reveal">
+    <div class="tag">Simple to get started</div>
+    <h2 class="section-title">How it works</h2>
+    <p class="section-intro" style="max-width:480px;margin:14px auto 0">Getting started is straightforward. No waiting list, no GP referral needed.</p>
+  </div>
+  <div class="steps reveal">
+    <div class="step-item"><div class="step-number">01</div><h3>Get in touch</h3><p>Contact us by phone, email, or the online portal. Tell us a little about what you're looking for and we'll match you with the right counsellor.</p></div>
+    <div class="step-item"><div class="step-number">02</div><h3>Your first session</h3><p>Your counsellor will take time to get to know you — no pressure, no judgement. A chance to see if you feel comfortable before committing to anything.</p></div>
+    <div class="step-item"><div class="step-number">03</div><h3>Work at your pace</h3><p>Sessions are typically 50 minutes, weekly or fortnightly. There's no fixed length to treatment — you're in control throughout.</p></div>
+  </div>
+  <div class="process-note reveal">
+    <div class="process-note-icon">🔒</div>
+    <p><strong>Everything is strictly confidential.</strong> What you share in a session stays in the room. Our counsellors follow the BACP ethical framework and are fully insured to practice.</p>
+  </div>
+</section>
+
+<section class="services-preview">
+  <div class="sp-top reveal">
+    <div><div class="tag">What we offer</div><h2 class="section-title">Counselling that fits your life</h2></div>
+    <p class="section-intro" style="max-width:340px">Whether you prefer face-to-face, phone, or video — we have something that works for you.</p>
+  </div>
+  <div class="sp-grid">
+    <div class="scard reveal reveal-d1"><div class="scard-icon">🧍</div><h3>Individual Counselling</h3><p>One-to-one sessions exploring whatever you're going through, at your own pace.</p><div class="scard-price">From £45 per session</div></div>
+    <div class="scard reveal reveal-d2"><div class="scard-icon">💑</div><h3>Couples Counselling</h3><p>A neutral space for you and your partner to talk, be heard, and work through challenges together.</p><div class="scard-price">From £60 per session</div></div>
+    <div class="scard reveal reveal-d3"><div class="scard-icon">🌱</div><h3>Young People (11–18)</h3><p>Specialist support for young people navigating school, identity, family life, and more.</p><div class="scard-price">From £40 per session</div></div>
+    <div class="scard reveal reveal-d4"><div class="scard-icon">💻</div><h3>Online Counselling</h3><p>Secure video sessions from wherever you are — the same quality of care, from home.</p><div class="scard-price">From £45 per session</div></div>
+    <div class="scard reveal reveal-d5"><div class="scard-icon">📞</div><h3>Telephone Counselling</h3><p>No video, no commute — just a private, confidential conversation at a time that suits.</p><div class="scard-price">From £45 per session</div></div>
+    <div class="scard reveal reveal-d6"><div class="scard-icon">🏢</div><h3>Workplace Wellbeing</h3><p>Employee counselling programmes for businesses of all sizes. Bespoke pricing available.</p><div class="scard-price">Contact us</div></div>
+  </div>
+  <div class="low-cost reveal" style="margin-top:16px"><strong>Low-cost sessions from £20</strong> — offered by our placement counsellor Erin. A great option if cost is a concern. <a href="contact.html" style="color:var(--terra);font-weight:700">Get in touch →</a></div>
+</section>
+
+<section class="team-preview">
+  <div class="tp-top reveal">
+    <div><div class="tag">The people behind the practice</div><h2 class="section-title">Meet our counsellors</h2></div>
+    <a href="team.html" class="btn-ghost">View all profiles</a>
+  </div>
+  <div class="tp-grid">
+    <div class="tcard reveal reveal-d1"><div class="tcard-photo"><div class="tcard-photo-bg"></div><div class="tcard-initial">S</div></div><div class="tcard-body"><div class="tcard-name">Sally Jones</div><div class="tcard-role">MBACP · Founder & Senior Counsellor</div><div class="tcard-bio">Founder of the practice since 2015. Integrative therapist who tailors her approach for each client.</div></div></div>
+    <div class="tcard reveal reveal-d2"><div class="tcard-photo"><div class="tcard-photo-bg"></div><div class="tcard-initial">L</div></div><div class="tcard-body"><div class="tcard-name">Lisa Batham</div><div class="tcard-role">MBACP · Senior Counsellor</div><div class="tcard-bio">20+ years of experience including time as a Clinician in Community Mental Health.</div></div></div>
+    <div class="tcard reveal reveal-d3"><div class="tcard-photo"><div class="tcard-photo-bg"></div><div class="tcard-initial">C</div></div><div class="tcard-body"><div class="tcard-name">Charlotte Cropper</div><div class="tcard-role">MBACP · Counsellor</div><div class="tcard-bio">Integrative therapist specialising in adults and young people. Person-centred and adaptable.</div></div></div>
+  </div>
+  <div style="text-align:center;margin-top:40px" class="reveal"><a href="team.html" class="btn-primary">Meet the full team</a></div>
+</section>
+
+<section class="testimonials">
+  <div class="testi-header reveal"><div class="tag">What clients say</div><h2 class="section-title">In their own words</h2></div>
+  <div class="testi-grid">
+    <div class="testi-card reveal reveal-d1"><div class="testi-stars">★★★★★</div><span class="testi-open">"</span><p class="testi-text">Sally really made us feel at ease, comfortable and relaxed. Given the circumstances of our situation we found ourselves putting our trust in her completely. Excellent session.</p><div class="testi-attr">Couples client</div></div>
+    <div class="testi-card reveal reveal-d2"><div class="testi-stars">★★★★★</div><span class="testi-open">"</span><p class="testi-text">[PLACEHOLDER — Sally to provide real testimonial here. Remove this text and replace with a genuine client quote.]</p><div class="testi-attr">Individual client</div></div>
+    <div class="testi-card reveal reveal-d3"><div class="testi-stars">★★★★★</div><span class="testi-open">"</span><p class="testi-text">[PLACEHOLDER — Sally to provide real testimonial here. Remove this text and replace with a genuine client quote.]</p><div class="testi-attr">Individual client</div></div>
+  </div>
+</section>
+
+<section class="concerns">
+  <div class="concerns-inner">
+    <div class="reveal">
+      <div class="tag">Areas we cover</div>
+      <h2 class="section-title">Therapy can help with...</h2>
+      <p class="section-intro">These are some of the areas our counsellors work with. If you don't see your situation, get in touch anyway.</p>
+    </div>
+    <div class="tag-cloud reveal">
+      <a href="contact.html" class="c-tag">Anxiety</a><a href="contact.html" class="c-tag">Depression</a><a href="contact.html" class="c-tag">Trauma</a><a href="contact.html" class="c-tag">PTSD & CPTSD</a><a href="contact.html" class="c-tag">Bereavement</a><a href="contact.html" class="c-tag">Relationships</a><a href="contact.html" class="c-tag">Separation & Divorce</a><a href="contact.html" class="c-tag">Abuse & Neglect</a><a href="contact.html" class="c-tag">Anger</a><a href="contact.html" class="c-tag">Stress</a><a href="contact.html" class="c-tag">Addiction</a><a href="contact.html" class="c-tag">Loneliness</a><a href="contact.html" class="c-tag">Confidence & Self-Esteem</a><a href="contact.html" class="c-tag">Sexual Identity</a><a href="contact.html" class="c-tag">Phobias</a><a href="contact.html" class="c-tag">Rape & Sexual Assault</a><a href="contact.html" class="c-tag">Work Issues</a><a href="contact.html" class="c-tag">Suicidal Thoughts</a><a href="contact.html" class="c-tag">Infant Loss</a><a href="contact.html" class="c-tag">Young People (11–18)</a>
+    </div>
+  </div>
+</section>
+
+<div class="pullquote">
+  <blockquote>"When we talk about our feelings, they become less overwhelming, less upsetting, and less scary."</blockquote>
+  <cite>Fred Rogers</cite>
+</div>
+
+<script src="shared.js"></script>
+</body>
+</html>

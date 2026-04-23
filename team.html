@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Team | North Wales Reflections</title>
+<meta name="description" content="Meet the qualified counsellors at North Wales Reflections, Colwyn Bay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.team-section { background: white; padding: 80px; }
+.team-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin-top: 52px; }
+.counsellor-card {
+  display: grid; grid-template-columns: 180px 1fr;
+  border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+  background: white; transition: box-shadow 0.25s;
+}
+.counsellor-card:hover { box-shadow: 0 12px 40px rgba(0,0,0,0.09); }
+.counsellor-photo {
+  background: linear-gradient(160deg, #c5d9c7, #d8e8da);
+  display: flex; align-items: center; justify-content: center;
+}
+.counsellor-initial {
+  width: 80px; height: 80px; border-radius: 50%;
+  background: white; display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 500;
+  color: var(--green-dark); box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+.counsellor-body { padding: 28px 28px; }
+.counsellor-name { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 500; color: var(--charcoal); margin-bottom: 4px; }
+.counsellor-creds { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--green-dark); margin-bottom: 14px; }
+.counsellor-bio { font-size: 0.84rem; color: var(--mid); line-height: 1.75; font-weight: 300; margin-bottom: 16px; }
+.counsellor-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.spec-tag {
+  background: var(--green-pale); border: 1px solid var(--green-muted);
+  color: var(--green-dark); font-size: 0.68rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  padding: 3px 10px; border-radius: 2px;
+}
+.counsellor-card.full-width { grid-column: 1 / -1; grid-template-columns: 260px 1fr; }
+.placement-note {
+  background: var(--terra-pale); border: 1px solid #e5c5b0; border-radius: 8px;
+  padding: 12px 16px; font-size: 0.8rem; color: var(--ink); margin-top: 14px;
+}
+.placement-note strong { color: var(--terra); }
+.contact-note { background: var(--cream-dark); padding: 60px 80px; text-align: center; }
+.contact-note h2 { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 400; font-style: italic; color: var(--charcoal); margin-bottom: 14px; }
+.contact-note p { font-size: 0.95rem; color: var(--mid); font-weight: 300; margin-bottom: 28px; }
+@media(max-width:900px){
+  .team-section{padding:60px 24px;}
+  .team-grid{grid-template-columns:1fr;}
+  .counsellor-card{grid-template-columns:1fr;}
+  .counsellor-card.full-width{grid-column:auto;grid-template-columns:1fr;}
+  .counsellor-photo{height:160px;}
+  .contact-note{padding:60px 24px;}
+}
+</style>
+</head>
+<body>
+<div class="page-header">
+  <div class="tag">The people behind the practice</div>
+  <h1>Meet our counsellors</h1>
+  <p>Every member of our team is qualified, experienced, and committed to giving you a safe and confidential space to be heard.</p>
+</div>
+
+<section class="team-section">
+  <div class="reveal"><div class="tag">Our team</div><p class="section-intro" style="max-width:600px;margin-top:10px">Not sure which counsellor is right for you? That's completely normal. Contact Sally and she'll help match you to the best fit.</p></div>
+
+  <div class="team-grid">
+    <div class="counsellor-card reveal reveal-d1">
+      <div class="counsellor-photo"><div class="counsellor-initial">S</div></div>
+      <div class="counsellor-body">
+        <div class="counsellor-name">Sally Jones</div>
+        <div class="counsellor-creds">MBACP · Founder & Senior Counsellor</div>
+        <p class="counsellor-bio">Sally is the founder of North Wales Reflections and has managed the practice since 2015. She is an integrative therapist with many years of experience, offering a blend of approaches to allow her clients to gain the best results from their therapy.<br><br>[PLACEHOLDER — Sally to add more personal detail about her approach, background, or specialisms here.]</p>
+        <div class="counsellor-tags"><span class="spec-tag">Integrative</span><span class="spec-tag">Individual</span><span class="spec-tag">Couples</span><span class="spec-tag">Adults</span></div>
+      </div>
+    </div>
+
+    <div class="counsellor-card reveal reveal-d2">
+      <div class="counsellor-photo"><div class="counsellor-initial">L</div></div>
+      <div class="counsellor-body">
+        <div class="counsellor-name">Lisa Batham</div>
+        <div class="counsellor-creds">MBACP · Senior Counsellor</div>
+        <p class="counsellor-bio">Lisa has been with our team for 3 years, but brings a wealth of knowledge and experience from 20+ years as a Counsellor, including several years as a Clinician in Community Mental Health.<br><br>[PLACEHOLDER — Lisa to add more personal detail about her approach, background, or specialisms here.]</p>
+        <div class="counsellor-tags"><span class="spec-tag">Individual</span><span class="spec-tag">Couples</span><span class="spec-tag">Community Mental Health</span></div>
+      </div>
+    </div>
+
+    <div class="counsellor-card reveal reveal-d3">
+      <div class="counsellor-photo"><div class="counsellor-initial">C</div></div>
+      <div class="counsellor-body">
+        <div class="counsellor-name">Charlotte Cropper</div>
+        <div class="counsellor-creds">MBACP · Counsellor</div>
+        <p class="counsellor-bio">Charlotte is a highly skilled Integrative Therapist who works with both adults and young people, using a Person-Centred approach to personalise sessions for each client's needs.<br><br>[PLACEHOLDER — Charlotte to add more personal detail about her approach, background, or specialisms here.]</p>
+        <div class="counsellor-tags"><span class="spec-tag">Integrative</span><span class="spec-tag">Person-Centred</span><span class="spec-tag">Young People</span><span class="spec-tag">Adults</span></div>
+      </div>
+    </div>
+
+    <div class="counsellor-card reveal reveal-d4">
+      <div class="counsellor-photo"><div class="counsellor-initial">T</div></div>
+      <div class="counsellor-body">
+        <div class="counsellor-name">Tina Emery</div>
+        <div class="counsellor-creds">MBACP · Counsellor</div>
+        <p class="counsellor-bio">Along with working with common mental health conditions such as anxiety and depression, Tina also specialises in bereavement, infantile death, miscarriage and stillbirth. Appointments with Tina are available on a Saturday and are available to clients from 16 years+.<br><br>[PLACEHOLDER — Tina to add more personal detail here.]</p>
+        <div class="counsellor-tags"><span class="spec-tag">Bereavement</span><span class="spec-tag">Infant Loss</span><span class="spec-tag">Anxiety</span><span class="spec-tag">Depression</span><span class="spec-tag">Saturdays</span></div>
+      </div>
+    </div>
+
+    <div class="counsellor-card reveal reveal-d5">
+      <div class="counsellor-photo"><div class="counsellor-initial">J</div></div>
+      <div class="counsellor-body">
+        <div class="counsellor-name">Jonathan Taylor</div>
+        <div class="counsellor-creds">BACP · Counsellor</div>
+        <p class="counsellor-bio">Jon provides a safe, calm, and confidential space for anyone seeking therapy, free from demands or judgements. With training in both psychodynamic and humanistic therapies, Jon is equipped to support individuals through a range of challenges.<br><br>[PLACEHOLDER — Jonathan to add more personal detail here.]</p>
+        <div class="counsellor-tags"><span class="spec-tag">Psychodynamic</span><span class="spec-tag">Humanistic</span><span class="spec-tag">Individual</span></div>
+      </div>
+    </div>
+
+    <div class="counsellor-card reveal reveal-d6">
+      <div class="counsellor-photo"><div class="counsellor-initial">E</div></div>
+      <div class="counsellor-body">
+        <div class="counsellor-name">Erin Kenway</div>
+        <div class="counsellor-creds">Placement Counsellor</div>
+        <p class="counsellor-bio">Erin is in the final year of her professional counselling training and is offering low-cost counselling sessions (£20) as part of her placement with North Wales Reflections. All sessions are fully supervised to the same ethical standards as the rest of the team.<br><br>To book with Erin, contact Sally directly.</p>
+        <div class="placement-note"><strong>Low-cost sessions — £20.</strong> A great option if cost is a barrier to accessing support.</div>
+        <div class="counsellor-tags" style="margin-top:12px"><span class="spec-tag">Placement</span><span class="spec-tag">Low-Cost</span><span class="spec-tag">Supervised</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="pullquote">
+  <blockquote>"Sometimes the bravest and most important thing you can do is just show up."</blockquote>
+  <cite>Brené Brown</cite>
+</div>
+
+<div class="contact-note">
+  <h2>Not sure who to choose?</h2>
+  <p>That's completely fine. Contact Sally and she'll help match you with the right counsellor for your situation.</p>
+  <a href="contact.html" class="btn-primary">Get in touch</a>
+</div>
+
+<script src="shared.js"></script>
+</body>
+</html>

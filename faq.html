@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ | North Wales Reflections</title>
+<meta name="description" content="Frequently asked questions about counselling at North Wales Reflections, Colwyn Bay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.faq-section { background: white; padding: 80px; }
+.faq-inner { display: grid; grid-template-columns: 280px 1fr; gap: 72px; align-items: start; }
+.faq-nav { position: sticky; top: 90px; }
+.faq-nav h3 { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); font-weight: 700; margin-bottom: 16px; }
+.faq-nav ul { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.faq-nav a { text-decoration: none; font-size: 0.85rem; color: var(--mid); font-weight: 400; padding: 6px 0; display: block; border-left: 2px solid transparent; padding-left: 12px; transition: color 0.2s, border-color 0.2s; }
+.faq-nav a:hover { color: var(--charcoal); border-left-color: var(--green); }
+.faq-categories { display: flex; flex-direction: column; gap: 56px; }
+.faq-cat-title { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 500; color: var(--charcoal); margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid var(--green-muted); }
+.faq-list { display: flex; flex-direction: column; gap: 2px; }
+.faq-item { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: white; }
+.faq-q { width: 100%; background: none; border: none; padding: 18px 22px; text-align: left; cursor: pointer; font-family: 'Lato', sans-serif; font-size: 0.92rem; font-weight: 700; color: var(--charcoal); display: flex; justify-content: space-between; align-items: center; gap: 16px; transition: color 0.2s, background 0.2s; }
+.faq-q:hover { color: var(--green-dark); background: var(--green-pale); }
+.faq-item.open .faq-q { color: var(--green-dark); background: var(--green-pale); }
+.faq-icon { font-size: 1.1rem; color: var(--green); flex-shrink: 0; transition: transform 0.25s; }
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.2s; font-size: 0.88rem; color: var(--mid); line-height: 1.8; font-weight: 300; padding: 0 22px; }
+.faq-item.open .faq-a { max-height: 400px; padding: 4px 22px 20px; }
+.still-stuck { background: var(--cream-dark); padding: 80px; text-align: center; }
+.still-stuck h2 { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 400; font-style: italic; color: var(--charcoal); margin-bottom: 14px; }
+.still-stuck p { font-size: 0.95rem; color: var(--mid); font-weight: 300; margin-bottom: 28px; max-width: 480px; margin-left: auto; margin-right: auto; }
+@media(max-width:900px){
+  .faq-section,.still-stuck{padding:60px 24px;}
+  .faq-inner{grid-template-columns:1fr;gap:40px;}
+  .faq-nav{position:static;display:none;}
+}
+</style>
+</head>
+<body>
+<div class="page-header">
+  <div class="tag">Common questions</div>
+  <h1>Frequently asked questions</h1>
+  <p>Everything you might want to know before getting in touch. If your question isn't here, just ask.</p>
+</div>
+
+<section class="faq-section">
+  <div class="faq-inner">
+    <div class="faq-nav reveal">
+      <h3>Jump to</h3>
+      <ul>
+        <li><a href="#getting-started">Getting started</a></li>
+        <li><a href="#sessions">Sessions & process</a></li>
+        <li><a href="#confidentiality">Confidentiality</a></li>
+        <li><a href="#cost">Cost & payment</a></li>
+        <li><a href="#online">Online & phone</a></li>
+        <li><a href="#young-people">Young people</a></li>
+      </ul>
+    </div>
+    <div class="faq-categories reveal">
+
+      <div id="getting-started">
+        <div class="faq-cat-title">Getting started</div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q">Do I need a GP referral to book? <span class="faq-icon">+</span></button><div class="faq-a">No. You can refer yourself directly — just get in touch by phone, email, or through our online booking portal. There's no waiting list and no need to go through your GP first.</div></div>
+          <div class="faq-item"><button class="faq-q">How do I choose the right counsellor? <span class="faq-icon">+</span></button><div class="faq-a">Contact Sally and she'll help match you with the counsellor who best fits your needs and situation. If for any reason you'd like to try someone different, that's completely fine — the most important thing is that you feel comfortable.</div></div>
+          <div class="faq-item"><button class="faq-q">What happens in the first session? <span class="faq-icon">+</span></button><div class="faq-a">Your first session is mostly a chance to get to know each other. Your counsellor will ask some questions about what's brought you to therapy and what you're hoping to get from it. There's no pressure — you only share what you feel comfortable with, and you're not committing to anything beyond that first session.</div></div>
+          <div class="faq-item"><button class="faq-q">How quickly can I be seen? <span class="faq-icon">+</span></button><div class="faq-a">[PLACEHOLDER — Sally to add current waiting time info here. e.g. "We aim to offer an initial appointment within X working days."]</div></div>
+        </div>
+      </div>
+
+      <div id="sessions">
+        <div class="faq-cat-title">Sessions & process</div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q">How long does a session last? <span class="faq-icon">+</span></button><div class="faq-a">Sessions are typically 50 minutes. We usually recommend starting on a weekly basis, though the frequency is flexible depending on what works for you.</div></div>
+          <div class="faq-item"><button class="faq-q">How many sessions will I need? <span class="faq-icon">+</span></button><div class="faq-a">There's no fixed answer — it depends entirely on you and what you're working through. Some people find a handful of sessions helpful; others prefer to come for longer. You're always in control and can stop or pause at any time.</div></div>
+          <div class="faq-item"><button class="faq-q">What type of therapy do you use? <span class="faq-icon">+</span></button><div class="faq-a">Our counsellors use a range of approaches including integrative, person-centred, psychodynamic, and humanistic therapy. The approach is always tailored to you — there's no one-size-fits-all method here.</div></div>
+          <div class="faq-item"><button class="faq-q">What if I want to stop or take a break? <span class="faq-icon">+</span></button><div class="faq-a">That's entirely up to you. You're not locked into anything. If you want to pause or stop, just let your counsellor know and they'll support you through that decision.</div></div>
+        </div>
+      </div>
+
+      <div id="confidentiality">
+        <div class="faq-cat-title">Confidentiality</div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q">Is everything I say kept confidential? <span class="faq-icon">+</span></button><div class="faq-a">Yes. All sessions are strictly confidential and bound by the BACP ethical framework. The only exceptions involve specific safeguarding situations — for example, if there is a serious and immediate risk of harm to you or someone else. Your counsellor will explain these limits clearly in your first session.</div></div>
+          <div class="faq-item"><button class="faq-q">Will you contact my GP or employer? <span class="faq-icon">+</span></button><div class="faq-a">No — not without your explicit consent. We never share information with your GP, employer, or anyone else unless you ask us to or a rare safeguarding situation applies.</div></div>
+          <div class="faq-item"><button class="faq-q">How is my personal data stored? <span class="faq-icon">+</span></button><div class="faq-a">We take data protection seriously and comply with UK GDPR requirements. Please see our <a href="privacy.html" style="color:var(--green-dark);font-weight:700">Privacy Policy</a> for full details.</div></div>
+        </div>
+      </div>
+
+      <div id="cost">
+        <div class="faq-cat-title">Cost & payment</div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q">What are your session prices? <span class="faq-icon">+</span></button><div class="faq-a">Individual sessions range from £45–£50 depending on the counsellor. Couples sessions are £60. Young people's sessions start from £40. Low-cost sessions with our placement counsellor Erin are £20. See our <a href="prices.html" style="color:var(--green-dark);font-weight:700">Prices page</a> for the full breakdown.</div></div>
+          <div class="faq-item"><button class="faq-q">What if I can't afford the standard rate? <span class="faq-icon">+</span></button><div class="faq-a">We offer low-cost sessions at £20 with our placement counsellor Erin Kenway. These are fully supervised and delivered to the same professional standards. Contact Sally to arrange.</div></div>
+          <div class="faq-item"><button class="faq-q">How do I pay? <span class="faq-icon">+</span></button><div class="faq-a">[PLACEHOLDER — Sally to add payment method information here.]</div></div>
+          <div class="faq-item"><button class="faq-q">What is your cancellation policy? <span class="faq-icon">+</span></button><div class="faq-a">[PLACEHOLDER — Sally to add cancellation policy details here.]</div></div>
+        </div>
+      </div>
+
+      <div id="online">
+        <div class="faq-cat-title">Online & telephone counselling</div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q">Is online counselling as effective as face-to-face? <span class="faq-icon">+</span></button><div class="faq-a">Yes — research consistently shows that online counselling is just as effective as in-person therapy for most people. Many clients actually find it easier to open up from the comfort of home.</div></div>
+          <div class="faq-item"><button class="faq-q">What do I need for an online session? <span class="faq-icon">+</span></button><div class="faq-a">Just a phone, tablet, or laptop with a working camera and microphone, and a private space where you won't be interrupted. We'll send you a secure video link before your session.</div></div>
+          <div class="faq-item"><button class="faq-q">Can I do telephone counselling if I don't want to be on camera? <span class="faq-icon">+</span></button><div class="faq-a">Absolutely. Telephone counselling is available with Tina and can be arranged with other counsellors on request. Just let us know when you get in touch.</div></div>
+        </div>
+      </div>
+
+      <div id="young-people">
+        <div class="faq-cat-title">Counselling for young people</div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-q">What age range do you work with? <span class="faq-icon">+</span></button><div class="faq-a">We offer counselling for young people from age 11 upwards. Charlotte works with 11–18 year olds; Tina works with clients aged 16 and over.</div></div>
+          <div class="faq-item"><button class="faq-q">Does a parent need to be involved? <span class="faq-icon">+</span></button><div class="faq-a">Parental consent is required for clients under 16. For young people aged 16 and above, sessions can be arranged independently. We're experienced in working sensitively with young clients and their families.</div></div>
+          <div class="faq-item"><button class="faq-q">Will you tell my parents what I say in sessions? <span class="faq-icon">+</span></button><div class="faq-a">Your sessions are confidential. We will only share information with a parent or carer in very specific safeguarding situations, which your counsellor will explain clearly at the start.</div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="still-stuck">
+  <h2>Still have a question?</h2>
+  <p>There's no such thing as a silly question. Get in touch and we'll do our best to help.</p>
+  <a href="contact.html" class="btn-primary">Contact us</a>
+</section>
+
+<script src="shared.js"></script>
+<script>
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+</script>
+</body>
+</html>
